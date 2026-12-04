@@ -15,3 +15,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Direction smoothing for steadier lines.
 - Tray menu with status, toggle, and exit actions.
 - Unit tests for cursor snapping and locking behavior.
+- Startup notification with the toggle hotkey, since Windows 11 hides new tray icons.
+
+### Fixed
+
+- Opening the app a second time no longer starts a duplicate tray instance.
