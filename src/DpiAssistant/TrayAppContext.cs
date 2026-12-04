@@ -47,6 +47,11 @@ namespace DpiAssistant
                 _mouseLockService.Start();
                 _keyboardHookService.Start();
                 UpdateTrayState();
+                _trayIcon.ShowBalloonTip(
+                    3000,
+                    AppInfo.ProductName + " is running",
+                    "Press Ctrl+Alt+L to turn line lock on or off.",
+                    ToolTipIcon.Info);
             }
             catch
             {
